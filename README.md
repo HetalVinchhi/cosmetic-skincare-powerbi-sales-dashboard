@@ -1,5 +1,7 @@
 # 💄 Cosmetic Insights Hub Dashboard (Power BI)
 
+![Cosmetic and Skincare Dashboard - PowerBI](./screenshots/1-cosmetic-skincare-dashboard-landing-page.png)
+
 ## 📌 Project Overview
 
 In the competitive cosmetics industry, understanding sales performance, product demand, and regional trends is essential for driving growth and profitability. However, businesses often face challenges such as fragmented sales data, unclear performance metrics, and difficulty identifying top-performing products or markets.
@@ -95,6 +97,8 @@ A key highlight of this page is the **fully dynamic chart**, where users can:
 
 ### **2. Salesperson Insights**
 
+![Cosmetic and Skincare Dashboard - Sales Person - PowerBI](./screenshots/2-cosmetic-skincare-dashboard-sales-person.png)
+
 - Revenue by Salesperson & Month (Line Chart)  
 - Revenue vs Boxes Shipped (Combo Chart)  
 - Revenue per Box by Salesperson  
@@ -104,6 +108,8 @@ A key highlight of this page is the **fully dynamic chart**, where users can:
 ---
 
 ### **3. Country Insights**
+
+![Cosmetic and Skincare Dashboard - Country - PowerBI](./screenshots/3-cosmetic-skincare-dashboard-country.png)
 
 - Revenue by Month & Country (Line Chart)  
 - Revenue per Box by Country  
@@ -127,6 +133,8 @@ This page includes a **scatter plot divided into four analytical quadrants**, en
 
 ### **4. Product Insights**
 
+![Cosmetic and Skincare Dashboard - Sales Person - PowerBI](./screenshots/4-cosmetic-skincare-dashboard-product.png)
+
 - Monthly Product Revenue Trends  
 - Top/Bottom Products by Revenue  
 - Product-wise Performance Table  
@@ -137,6 +145,8 @@ This page includes a **scatter plot divided into four analytical quadrants**, en
 
 ### **5. Trend Insights**
 
+![Cosmetic and Skincare Dashboard - Sales Person - PowerBI](./screenshots/5-cosmetic-skincare-dashboard-trends.png)
+
 - Revenue Trend with **3-Month Forecasting**  
 - MoM Growth % Analysis  
 - Monthly Revenue Distribution  
@@ -146,6 +156,8 @@ This page includes a **scatter plot divided into four analytical quadrants**, en
 ---
 
 ### **6. Detailed Data View (Drill-through Page)**
+
+![Cosmetic and Skincare Dashboard - Sales Person - PowerBI](./screenshots/6-cosmetic-skincare-dashboard-detailed-view.png)
 
 - Transaction-level table including:
   - Date  
